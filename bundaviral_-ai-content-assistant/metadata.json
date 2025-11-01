@@ -1,0 +1,8 @@
+{
+  "name": "BundaViral: AI Content Assistant",
+  "description": "An AI-powered content creation assistant designed for mothers and small business owners to easily create engaging promotional content for social media platforms like TikTok and Facebook.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
